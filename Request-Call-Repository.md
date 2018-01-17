@@ -1,4 +1,3 @@
-# Request Call Repository
 Request call repository holds request calls in form of properties. It is a properties file to store request call. The request call is json map supporting following keys.
 
  | key | Required | possible value | description |
