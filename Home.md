@@ -4,6 +4,6 @@ Three steps for web services testing
 
 1. [Create request call in repository](Request-Call-Repository)
 2. [Request webservice call](Webservice-Request)
-3. [Do response validation] (Webservice-Response-Validation)
+3. [Do response validation](Webservice-Response-Validation)
 
 You can use [parameters in request call](Parameter-In-Request-Call).
