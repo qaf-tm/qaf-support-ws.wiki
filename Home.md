@@ -6,4 +6,4 @@ Three steps for web services testing
 2. [Request webservice call](Webservice-Request)
 3. [Do response validation](Webservice-Response-Validation)
 
-You can use [parameters in request call](Parameter-In-Request-Call).
+You can use [parameters in request call](Request-Call-Repository#parameterized-request-call).
