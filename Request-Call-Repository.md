@@ -31,11 +31,10 @@ Example request call in xml file:
     <req>
     {
      'endPoint':'/myservice-endpoint',
-     'query-parameters':
-       {
-       'param1':'val1',
-       'param2':'val2'
-       }
+     'headers':{
+          'Content-Type': 'application/xml'
+          },
+     'body':'file:resources/data/reqbody.xml'
     }
     </req>
   </sample>
@@ -45,18 +44,23 @@ You also can specify each request field as XML node. For example:
 ```xml
 <my>
   <sample>
-    <req>
+    <reqwithbody1>
        <endPoint>/myservice-endpoint</endPoint>
-       <query-parameters>
-       {
-       'param1':'val1',
-       'param2':'val2'
-       }
-      </query-parameters>
-      <body><![CDATA[
-      <message> here is xml body!... </message>
-   ]] ></body>
-    </req>
+       <headers>{'Content-Type': 'application/xml'}
+      </headers>
+      <body>file:resources/data/reqbody.xml</body>
+    </reqwithbody1>
+    <!-- using CDATA to provide inline xml body-->
+    <reqwithbody2>
+       <endPoint>/myservice-endpoint</endPoint>
+       <headers>{'Content-Type': 'application/xml'}</headers>
+      <body>
+          <![CDATA[
+            <message> here is xml body!... </message>
+          ]]>
+      </body>
+    </reqwithbody2>
+
   </sample>
 </my>
 ```
@@ -65,6 +69,8 @@ You also can specify each request field as XML node. For example:
 
 
 ```properties
+my.sample.req={'baseUrl':'${env.baseurl}','endPoint':'/myservice-endpoint','method':'POST','headers':{'Content-Type': 'application/xml'},'body':'file:resources/data/soapEnv1.xml'}
+
 my.sample.req={'baseUrl':'${env.baseurl}','endPoint':'/myservice-endpoint','method':'GET','headers':{},'query-parameters':{'param1':'val1','param2':'val2'},'form-parameters':{},'body':''}
 ```
 It is equivalent to
