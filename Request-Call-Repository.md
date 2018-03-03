@@ -20,6 +20,7 @@ The request call is json map supporting following fields.
  | query-parameters | Optional | json map of key-val pair | specify query parameter to set in request|
  | form-parameters | Optional | json map of key-val pair | specify form parameter to set in request |
  | body | Optional | request body | specify request body to set in request |
+ | response-schema| Optional | json schema | provide schema for response schema validation (support json response only) 
  | reference  | Optional | reference request call | another request call from which this request call to be derived (since 2.1.13)|
  | parameters | Optional | json map of key-val pair | default values for the parameters to be used to resolve parameters in request call body, form-parameters, headers, or query parameters (since 2.1.13)|
 
