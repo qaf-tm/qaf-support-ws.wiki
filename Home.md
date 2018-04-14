@@ -1,4 +1,4 @@
-Welcome to the qaf-support-ws wiki!
+Welcome to the [qaf-support-ws](/qmetry/qaf-support-ws#qaf-support-ws) wiki!
 
 Three steps for web services testing
 
