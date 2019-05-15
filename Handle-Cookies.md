@@ -47,3 +47,5 @@ public class ClientWithSessionManagenent extends RestClientFactory {
 
 }
 ```
+
+**Note**: Make sure that you have `qaf-support-ws` dependency added in your project.
